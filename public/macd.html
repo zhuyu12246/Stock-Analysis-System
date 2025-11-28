@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Awesome-pyecharts</title>
+                <script type="text/javascript" src="https://assets.pyecharts.org/assets/v5/echarts.min.js"></script>
+
+</head>
+<body >
+    <div id="5783f93b697a4b1391f502b7ba758742" class="chart-container" style="width:900px; height:500px; "></div>
+    <script>
+        var chart_5783f93b697a4b1391f502b7ba758742 = echarts.init(
+            document.getElementById('5783f93b697a4b1391f502b7ba758742'), 'white', {renderer: 'canvas'});
+        var option_5783f93b697a4b1391f502b7ba758742 = {
+    "animation": true,
+    "animationThreshold": 2000,
+    "animationDuration": 1000,
+    "animationEasing": "cubicOut",
+    "animationDelay": 0,
+    "animationDurationUpdate": 300,
+    "animationEasingUpdate": "cubicOut",
+    "animationDelayUpdate": 0,
+    "aria": {
+        "enabled": false
+    },
+    "color": [
+        "#5470c6",
+        "#91cc75",
+        "#fac858",
+        "#ee6666",
+        "#73c0de",
+        "#3ba272",
+        "#fc8452",
+        "#9a60b4",
+        "#ea7ccc"
+    ],
+    "series": [
+        {
+            "type": "bar",
+            "name": "MACD",
+            "legendHoverLink": true,
+            "data": [
+                0.0,
+                0.00638176638177157,
+                -0.2168391490328787,
+                -0.3477747477305826,
+                -0.5365388236592068,
+                -1.0779746230487675,
+                -1.8504616496582642,
+                -2.3221200135300037,
+                -2.6324834608536705,
+                -2.9397769485191816,
+                -3.1821319380175765,
+                -3.283895739612987,
+                -3.194577968901555,
+                -3.0754306788125163,
+                -2.8824186346822245,
+                -2.5595468777746433,
+                -2.6419744542399286,
+                -2.6022584591145588,
+                -2.206443836619023,
+                -1.9804757553291452,
+                -1.76810217875925,
+                -1.6780875284123553,
+                -1.7431975598680722,
+                -1.4393014584744748,
+                -1.1042341259470163,
+                -0.9543752856369281,
+                -0.8005613761559545,
+                -0.49064379606510045,
+                -0.33557282823250034,
+                -0.2262087043951908,
+                -0.20575295262072046,
+                -0.3094328855310806,
+                -0.41665297102459675,
+                -0.5732880468839099,
+                -0.6894746385470896,
+                -0.834071260066132,
+                -0.9697629577227431,
+                -1.2070169891320859,
+                -1.4629052816706718,
+                -1.752813142985275,
+                -2.263107756345889,
+                -2.5142718237213444,
+                -2.6018303172636905
+            ],
+            "realtimeSort": false,
+            "showBackground": false,
+            "stackStrategy": "samesign",
+            "cursor": "pointer",
+            "barMinHeight": 0,
+            "barCategoryGap": "20%",
+            "barGap": "30%",
+            "large": false,
+            "largeThreshold": 400,
+            "seriesLayoutBy": "column",
+            "datasetIndex": 0,
+            "clip": true,
+            "zlevel": 0,
+            "z": 2,
+            "label": {
+                "show": false,
+                "margin": 8
+            }
+        },
+        {
+            "type": "bar",
+            "name": "Signal Line",
+            "legendHoverLink": true,
+            "data": [
+                0.0,
+                0.001276353276354314,
+                -0.0423467471854923,
+                -0.10343234729451037,
+                -0.19005364256744967,
+                -0.36763783866371325,
+                -0.6642026008626234,
+                -0.9957860833960994,
+                -1.3231255588876136,
+                -1.6464558368139273,
+                -1.9535910570546573,
+                -2.2196519935663233,
+                -2.4146371886333697,
+                -2.546795886669199,
+                -2.6139204362718043,
+                -2.603045724572372,
+                -2.6108314705058833,
+                -2.6091168682276185,
+                -2.5285822619058993,
+                -2.4189609605905487,
+                -2.288789204224289,
+                -2.1666488690619023,
+                -2.0819586072231364,
+                -1.9534271774734042,
+                -1.7835885671681269,
+                -1.6177459108618872,
+                -1.454309003920701,
+                -1.2615759623495808,
+                -1.0763753355261647,
+                -0.90634200929997,
+                -0.7662241979641201,
+                -0.6748659354775123,
+                -0.6232233425869292,
+                -0.6132362834463254,
+                -0.6284839544664782,
+                -0.669601415586409,
+                -0.7296337240136759,
+                -0.8251103770373579,
+                -0.9526693579640209,
+                -1.1126981149682718,
+                -1.3427800432437953,
+                -1.5770783993393052,
+                -1.7820287829241823
+            ],
+            "realtimeSort": false,
+            "showBackground": false,
+            "stackStrategy": "samesign",
+            "cursor": "pointer",
+            "barMinHeight": 0,
+            "barCategoryGap": "20%",
+            "barGap": "30%",
+            "large": false,
+            "largeThreshold": 400,
+            "seriesLayoutBy": "column",
+            "datasetIndex": 0,
+            "clip": true,
+            "zlevel": 0,
+            "z": 2,
+            "label": {
+                "show": false,
+                "margin": 8
+            }
+        }
+    ],
+    "legend": [
+        {
+            "data": [
+                "MACD",
+                "Signal Line"
+            ],
+            "selected": {},
+            "show": true,
+            "padding": 5,
+            "itemGap": 10,
+            "itemWidth": 25,
+            "itemHeight": 14,
+            "backgroundColor": "transparent",
+            "borderColor": "#ccc",
+            "borderRadius": 0,
+            "pageButtonItemGap": 5,
+            "pageButtonPosition": "end",
+            "pageFormatter": "{current}/{total}",
+            "pageIconColor": "#2f4554",
+            "pageIconInactiveColor": "#aaa",
+            "pageIconSize": 15,
+            "animationDurationUpdate": 800,
+            "selector": false,
+            "selectorPosition": "auto",
+            "selectorItemGap": 7,
+            "selectorButtonGap": 10
+        }
+    ],
+    "tooltip": {
+        "show": true,
+        "trigger": "item",
+        "triggerOn": "mousemove|click",
+        "axisPointer": {
+            "type": "line"
+        },
+        "showContent": true,
+        "alwaysShowContent": false,
+        "showDelay": 0,
+        "hideDelay": 100,
+        "enterable": false,
+        "confine": false,
+        "appendToBody": false,
+        "transitionDuration": 0.4,
+        "textStyle": {
+            "fontSize": 14
+        },
+        "borderWidth": 0,
+        "padding": 5,
+        "order": "seriesAsc"
+    },
+    "xAxis": [
+        {
+            "show": true,
+            "scale": false,
+            "nameLocation": "end",
+            "nameGap": 15,
+            "gridIndex": 0,
+            "inverse": false,
+            "offset": 0,
+            "splitNumber": 5,
+            "minInterval": 0,
+            "splitLine": {
+                "show": true,
+                "lineStyle": {
+                    "show": true,
+                    "width": 1,
+                    "opacity": 1,
+                    "curveness": 0,
+                    "type": "solid"
+                }
+            },
+            "data": [
+                "2024-04-08",
+                "2024-04-09",
+                "2024-04-10",
+                "2024-04-11",
+                "2024-04-12",
+                "2024-04-15",
+                "2024-04-16",
+                "2024-04-17",
+                "2024-04-18",
+                "2024-04-19",
+                "2024-04-22",
+                "2024-04-23",
+                "2024-04-24",
+                "2024-04-25",
+                "2024-04-26",
+                "2024-04-29",
+                "2024-04-30",
+                "2024-05-06",
+                "2024-05-07",
+                "2024-05-08",
+                "2024-05-09",
+                "2024-05-10",
+                "2024-05-13",
+                "2024-05-14",
+                "2024-05-15",
+                "2024-05-16",
+                "2024-05-17",
+                "2024-05-20",
+                "2024-05-21",
+                "2024-05-22",
+                "2024-05-23",
+                "2024-05-24",
+                "2024-05-27",
+                "2024-05-28",
+                "2024-05-29",
+                "2024-05-30",
+                "2024-05-31",
+                "2024-06-03",
+                "2024-06-04",
+                "2024-06-05",
+                "2024-06-06",
+                "2024-06-07",
+                "2024-06-11"
+            ]
+        }
+    ],
+    "yAxis": [
+        {
+            "show": true,
+            "scale": false,
+            "nameLocation": "end",
+            "nameGap": 15,
+            "gridIndex": 0,
+            "inverse": false,
+            "offset": 0,
+            "splitNumber": 5,
+            "minInterval": 0,
+            "splitLine": {
+                "show": true,
+                "lineStyle": {
+                    "show": true,
+                    "width": 1,
+                    "opacity": 1,
+                    "curveness": 0,
+                    "type": "solid"
+                }
+            }
+        }
+    ],
+    "title": [
+        {
+            "show": true,
+            "text": "MACD\u6307\u6807",
+            "target": "blank",
+            "subtarget": "blank",
+            "padding": 5,
+            "itemGap": 10,
+            "textAlign": "auto",
+            "textVerticalAlign": "auto",
+            "triggerEvent": false
+        }
+    ]
+};
+        chart_5783f93b697a4b1391f502b7ba758742.setOption(option_5783f93b697a4b1391f502b7ba758742);
+    </script>
+</body>
+</html>
